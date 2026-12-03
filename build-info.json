@@ -1,10 +1,10 @@
 {
   "name": "So far. · 至此",
-  "release": "links-review-4-20261127",
-  "sourceCommit": "7145f9f",
-  "contentAsAt": "2026-11-27",
+  "release": "fernspan-link-20261130",
+  "sourceCommit": "efbee27",
+  "contentAsAt": "2026-12-03",
   "files": 476,
-  "artifactDigest": "ed3da29171a064779ba97fa44e54c35731a73274b6b04b9f19671057191c4ab0",
+  "artifactDigest": "a9ab8ff633fc11155d14579161930e95993d018096ccb90d08b2b4992a120a6b",
   "manuscripts": {
     "pinn": "1e72d39c6d46d6624dab2b46a93b735ed2a1dbb7",
     "bsc": "4838389b6730106981df90e2b4d51dcc1e6f4a3f",

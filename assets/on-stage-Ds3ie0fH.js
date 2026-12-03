@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/contact-sheet-BB0roKLh.js","assets/boot-Dv4BXYax.js","assets/boot-NI06KSQ2.css","assets/live-ByStHgX8.js","assets/zh-space-p1QlLZT2.js"])))=>i.map(i=>d[i]);
+import{_ as t}from"./boot-Dv4BXYax.js";import{s,a,l as o}from"./chapter-DqFqs7TM.js";s("on-stage",s=>a(s,"contact-sheet",'[data-sys="contact-sheet"]',o(()=>t(()=>import("./contact-sheet-BB0roKLh.js"),__vite__mapDeps([0,1,2,3,4])),t=>t.mountContactSheet)));

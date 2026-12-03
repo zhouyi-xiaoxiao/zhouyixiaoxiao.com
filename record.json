@@ -57,6 +57,26 @@
       }
     },
     {
+      "id": "projects_code-fernspan",
+      "chapter": 10,
+      "start": "2026-10",
+      "end": null,
+      "status": "live",
+      "statusLabel": {
+        "en": "Live",
+        "zh": "已上线"
+      },
+      "title": {
+        "en": "FernspanAI, my own small AI company",
+        "zh": "FernspanAI：我自己的小型 AI 公司"
+      },
+      "href": {
+        "en": "/workshop/#r-projects_code-fernspan",
+        "zh": "/zh/workshop/#r-projects_code-fernspan"
+      },
+      "next": false
+    },
+    {
       "id": "prior_site_design-brief-2026-09-28",
       "chapter": 8,
       "start": "2026-09-28",
