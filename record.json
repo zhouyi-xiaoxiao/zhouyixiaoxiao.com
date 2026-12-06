@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-06",
   "rule": {
     "next": "shown while today <= until (end date, or start for a dated one-off); undated work in progress stays until its status changes",
     "status": "a scheduled record whose until has passed shows statusLabelAfter (the label without the word Scheduled); nothing else changes"
@@ -49,7 +49,7 @@
         "en": "/ai/skipping-the-ime/#e-ai_research-ukairs-presentation",
         "zh": "/zh/ai/skipping-the-ime/#e-ai_research-ukairs-presentation"
       },
-      "next": true,
+      "next": false,
       "until": "2026-11-25",
       "statusLabelAfter": {
         "en": "Poster · 25 Nov 2026",

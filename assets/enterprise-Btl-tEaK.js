@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/trap-field-B9LDzs8Z.js","assets/boot-Dv4BXYax.js","assets/boot-NI06KSQ2.css","assets/live-ByStHgX8.js","assets/zh-space-p1QlLZT2.js","assets/data-C1UAwKtq.js"])))=>i.map(i=>d[i]);
-import{_ as a}from"./boot-Dv4BXYax.js";import{s as r,a as s,l as t}from"./chapter-DqFqs7TM.js";r("enterprise",r=>s(r,"trap-field",'[data-sys="trap-field"]',t(()=>a(()=>import("./trap-field-B9LDzs8Z.js"),__vite__mapDeps([0,1,2,3,4,5])),a=>a.mountTrapField)));

@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/gateway-flow-Bnyh0dLA.js","assets/boot-Dv4BXYax.js","assets/boot-NI06KSQ2.css","assets/live-ByStHgX8.js","assets/zh-space-p1QlLZT2.js","assets/data-C1UAwKtq.js"])))=>i.map(i=>d[i]);
-import{_ as a}from"./boot-Dv4BXYax.js";import{s as o,a as t,l as s}from"./chapter-DqFqs7TM.js";o("engine-room",o=>t(o,"gateway-flow",'[data-sys="gateway-flow"]',s(()=>a(()=>import("./gateway-flow-Bnyh0dLA.js"),__vite__mapDeps([0,1,2,3,4,5])),a=>a.mountGatewayFlow)));

@@ -1,6 +1,28 @@
 # zhouyixiaoxiao.com — So far.
 # Everything here is public and meant to be read, by people and by agents.
-# Agent-readable profile: https://zhouyixiaoxiao.com/llms.txt · https://zhouyixiaoxiao.com/profile.json
+# Agent-readable files:
+#   https://zhouyixiaoxiao.com/llms.txt
+#   https://zhouyixiaoxiao.com/llms-full.txt
+#   https://zhouyixiaoxiao.com/profile.json
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 User-agent: *
 Allow: /
 

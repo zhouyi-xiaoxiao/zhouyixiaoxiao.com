@@ -1,10 +1,10 @@
 {
   "name": "So far. · 至此",
-  "release": "fernspan-link-20261130",
-  "sourceCommit": "efbee27",
-  "contentAsAt": "2026-12-03",
-  "files": 476,
-  "artifactDigest": "a9ab8ff633fc11155d14579161930e95993d018096ccb90d08b2b4992a120a6b",
+  "release": "geo-analytics-20261206",
+  "sourceCommit": "0333279",
+  "contentAsAt": "2026-12-06",
+  "files": 478,
+  "artifactDigest": "f3fa0f2a258d372f608bb9b8303f6a852c90d71831f09fc78b84361a370c3e59",
   "manuscripts": {
     "pinn": "1e72d39c6d46d6624dab2b46a93b735ed2a1dbb7",
     "bsc": "4838389b6730106981df90e2b4d51dcc1e6f4a3f",

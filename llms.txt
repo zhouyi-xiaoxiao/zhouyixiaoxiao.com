@@ -4,7 +4,7 @@
 
 zhouyixiaoxiao.com is a live first-passage experiment run on one life: walkers leave Tianjin and search a luminous plate of 2021 to now for whatever you choose. Switch on the shortcuts actually taken, and the chart of arrival times splits into two peaks — which is the PhD result, and the way around this site.
 
-So far. — as of 25 Nov 2026. English at https://zhouyixiaoxiao.com/, Chinese (简体中文) mirror at https://zhouyixiaoxiao.com/zh/. This file is generated from the same content as the pages; facts link to the page that shows them. Also known as: Xiaoxiao Zhouyi, 周易潇潇.
+So far. — as of 6 Dec 2026. English at https://zhouyixiaoxiao.com/, Chinese (简体中文) mirror at https://zhouyixiaoxiao.com/zh/. This file is generated from the same content as the pages; facts link to the page that shows them. Also known as: Xiaoxiao Zhouyi, 周易潇潇.
 
 ## Current roles
 
@@ -28,7 +28,9 @@ So far. — as of 25 Nov 2026. English at https://zhouyixiaoxiao.com/, Chinese (
 - Email: <mailto:zhouyixiaoxiao@gmail.com>
 - [LinkedIn](https://www.linkedin.com/in/zhouyixiaoxiao/)
 - [GitHub](https://github.com/zhouyi-xiaoxiao)
+- [X (@xiaoxiaozhouyi)](https://x.com/xiaoxiaozhouyi)
 - [Instagram](https://www.instagram.com/zhouyixiaoxiao/)
+- [Bristol Pure](https://research-information.bris.ac.uk/en/persons/xiaoxiao-zhouyi/)
 - WeChat Channels (视频号): search “周易潇潇” in WeChat
 - [Contact](https://zhouyixiaoxiao.com/contact/): Write to me about research, AI products, teaching or speaking — or just to say hello.
 
