@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/route-walk-DmS0GuZt.js","assets/boot-BgBJEAEx.js","assets/boot-B1FzGfNn.css","assets/stage-CCYyQfLt.js","assets/zh-space-p1QlLZT2.js","assets/util-C6X3oK_r.js"])))=>i.map(i=>d[i]);
+import{_ as o}from"./boot-BgBJEAEx.js";import{s as a,a as t,l as r}from"./chapter-CChIWdv-.js";a("roots",a=>t(a,"route-walk",'[data-walk="route-walk"]',r(()=>o(()=>import("./route-walk-DmS0GuZt.js"),__vite__mapDeps([0,1,2,3,4,5])),o=>o.mountRouteWalk),void 0));

@@ -1,10 +1,10 @@
 {
   "name": "So far. · 至此",
-  "release": "geo-analytics-20261206",
-  "sourceCommit": "5ffb22f",
+  "release": "cookieless-analytics-20261206",
+  "sourceCommit": "977442c",
   "contentAsAt": "2026-12-06",
   "files": 478,
-  "artifactDigest": "a3f997c9108e6e841cfcc287ceb3edf90c75a856d85457b0f351fdbee4d04003",
+  "artifactDigest": "c6798803b30b2e69c8d58f30ddba453dab1dcc955537b98aa8b725b5f707d24b",
   "manuscripts": {
     "pinn": "1e72d39c6d46d6624dab2b46a93b735ed2a1dbb7",
     "bsc": "4838389b6730106981df90e2b4d51dcc1e6f4a3f",

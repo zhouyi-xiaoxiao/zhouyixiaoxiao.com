@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/reply-card-CIa7n3i4.js","assets/boot-BgBJEAEx.js","assets/boot-B1FzGfNn.css","assets/data-C3laC4eF.js","assets/zh-space-p1QlLZT2.js","assets/util-C6X3oK_r.js"])))=>i.map(i=>d[i]);
+import{_ as r}from"./boot-BgBJEAEx.js";import{s as a,a as o,l as t}from"./chapter-CChIWdv-.js";a("contact",a=>o(a,"reply card","section.reply-card [data-figure-root]",t(()=>r(()=>import("./reply-card-CIa7n3i4.js"),__vite__mapDeps([0,1,2,3,4,5])),r=>r.mountReplyCard)));

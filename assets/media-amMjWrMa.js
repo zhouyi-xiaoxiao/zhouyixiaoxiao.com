@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/film-strip-CJiuQg-t.js","assets/boot-BgBJEAEx.js","assets/boot-B1FzGfNn.css","assets/data-C3laC4eF.js","assets/zh-space-p1QlLZT2.js","assets/static-teaching-ljF8PeeT.js","assets/util-C6X3oK_r.js","assets/theme-T-RSZbwI.js"])))=>i.map(i=>d[i]);
+import{_ as i}from"./boot-BgBJEAEx.js";import{s as m,a as r,l as t}from"./chapter-CChIWdv-.js";m("media",m=>r(m,"film-strip","#fig [data-figure-root]",t(()=>i(()=>import("./film-strip-CJiuQg-t.js"),__vite__mapDeps([0,1,2,3,4,5,6,7])),i=>i.mountFilmStrip)));

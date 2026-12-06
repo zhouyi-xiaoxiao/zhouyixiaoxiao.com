@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/unit-charts-DOBq-MvA.js","assets/boot-BgBJEAEx.js","assets/boot-B1FzGfNn.css","assets/data-C3laC4eF.js","assets/zh-space-p1QlLZT2.js","assets/static-teaching-ljF8PeeT.js","assets/util-C6X3oK_r.js"])))=>i.map(i=>d[i]);
+import{_ as t}from"./boot-BgBJEAEx.js";import{s as a,a as r,l as s}from"./chapter-CChIWdv-.js";a("teaching",a=>r(a,"unit-charts","#fig [data-figure-root]",s(()=>t(()=>import("./unit-charts-DOBq-MvA.js"),__vite__mapDeps([0,1,2,3,4,5,6])),t=>t.mountUnitCharts)));

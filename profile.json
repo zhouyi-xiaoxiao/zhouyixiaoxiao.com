@@ -1010,7 +1010,24 @@
             "en": "Eleven units at once — from undergraduate tutorials to an MSc group project — and in September a twelfth, Linear Algebra.",
             "zh": "一次分到 11 门课——从本科小班辅导到硕士小组项目；9 月又加了第 12 门：线性代数。"
           },
-          "links": []
+          "links": [
+            {
+              "label": {
+                "en": "Bristol Year 1 Maths Revision Notes & Interactive Labs",
+                "zh": "布里斯托大一数学复习笔记与交互实验站"
+              },
+              "href": "https://tutorials.zhouyixiaoxiao.com",
+              "kind": "site"
+            },
+            {
+              "label": {
+                "en": "revision-notes-kit (open-source template)",
+                "zh": "复习笔记开源模板（GitHub）"
+              },
+              "href": "https://github.com/zhouyi-xiaoxiao/revision-notes-kit",
+              "kind": "repo"
+            }
+          ]
         },
         {
           "id": "school_teaching_service-tsr-contracts-2025",

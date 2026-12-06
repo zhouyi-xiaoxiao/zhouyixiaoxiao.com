@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/unabsorbed-D-h1K--3.js","assets/boot-BgBJEAEx.js","assets/boot-B1FzGfNn.css","assets/stage-CCYyQfLt.js","assets/zh-space-p1QlLZT2.js","assets/util-C6X3oK_r.js"])))=>i.map(i=>d[i]);
+import{_ as a}from"./boot-BgBJEAEx.js";import{s as o,a as s,l as r}from"./chapter-CChIWdv-.js";o("westward",o=>s(o,"unabsorbed",'[data-walk="unabsorbed"]',r(()=>a(()=>import("./unabsorbed-D-h1K--3.js"),__vite__mapDeps([0,1,2,3,4,5])),a=>a.mountUnabsorbed),void 0));
