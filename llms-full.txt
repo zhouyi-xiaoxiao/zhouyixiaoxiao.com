@@ -2,7 +2,7 @@
 
 > PhD researcher, University of Bristol — first-passage times of random walks and the evaluation of AI agents · R&D Scientist (AI), Yuexin International.
 
-So far. — as of 6 Dec 2026. Every public entry on https://zhouyixiaoxiao.com, by chapter: the chapter's key entries, then the rest newest first. Chinese titles in brackets; the Chinese pages are at https://zhouyixiaoxiao.com/zh/. Statuses are as of 6 Dec 2026; https://zhouyixiaoxiao.com/record.json carries each scheduled record's day (until) and its label after that day.
+So far. — as of 13 Dec 2026. Every public entry on https://zhouyixiaoxiao.com, by chapter: the chapter's key entries, then the rest newest first. Chinese titles in brackets; the Chinese pages are at https://zhouyixiaoxiao.com/zh/. Statuses are as of 13 Dec 2026; https://zhouyixiaoxiao.com/record.json carries each scheduled record's day (until) and its label after that day.
 
 ## Current roles
 
@@ -19,6 +19,20 @@ So far. — as of 6 Dec 2026. Every public entry on https://zhouyixiaoxiao.com, 
 - *Geometry-controlled folds of first-passage-time bimodality under localized absorption* — Xiaoxiao Zhouyi — Physical Review E — Submitted to Physical Review E · Jul 2026 (2026-07-30). [Research atlas](https://zhouyi-xiaoxiao.github.io/valley-k-small/) · [Reproduction archive](https://github.com/zhouyi-xiaoxiao/delayed-first-passage-peak)
 - *Programmable multimodality and saddle-node loss of reaction-time peaks under a fixed catalyst budget* — Xiaoxiao Zhouyi — Manuscript in preparation (2026-09). [Reproduction archive](https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes)
 - *Spectral diagnostics and local fixed-budget sensitivity of critical points in finite encounter-reaction models* — Xiaoxiao Zhouyi — Working paper (2026-07)
+
+## Open-source software & tools (Dec 2026)
+
+- apple-silicon-memory-governor
+- apple-silicon-media-arbiter
+- feishu-standin
+- wechat-local-gateway
+- whatsapp-local-gateway
+- revision-notes-kit
+- biopath-platform
+- openclaw-foundry-socialos
+- fusion.zhouyixiaoxiao.com
+- ime.zhouyixiaoxiao.com
+- ggml-org/llama.cpp PR #34382 (merged 11 Dec 2026: Jinja empty and trailing-comma tuple literals)
 
 ## 01 · First Passage — PhD research: when a random walker first arrives (首达——博士研究：随机游走者何时第一次到达)
 
@@ -310,20 +324,6 @@ Why it matters: A snapshot with a date on it, so the record stays honest: finish
 
 _Fig. 12 — Work still under way, each line a walker that has not arrived yet._
 
-
-## Open-source software & tools (Dec 2026)
-
-- [apple-silicon-memory-governor](https://github.com/zhouyi-xiaoxiao/apple-silicon-memory-governor) — memory governance for Apple Silicon workloads.
-- [apple-silicon-media-arbiter](https://github.com/zhouyi-xiaoxiao/apple-silicon-media-arbiter) — media-workload arbitration for Apple Silicon.
-- [feishu-standin](https://github.com/zhouyi-xiaoxiao/feishu-standin) — an away-mode stand-in agent for one-to-one Feishu chats.
-- [wechat-local-gateway](https://github.com/zhouyi-xiaoxiao/wechat-local-gateway) — loopback-only REST and MCP gateway for a logged-in WeChat desktop session (read-only defaults, confirmed writes).
-- [whatsapp-local-gateway](https://github.com/zhouyi-xiaoxiao/whatsapp-local-gateway) — local-only Node.js gateway archiving one linked WhatsApp device with loopback HTTP and MCP access.
-- [revision-notes-kit](https://github.com/zhouyi-xiaoxiao/revision-notes-kit) — Markdown and KaTeX maths revision materials.
-- [biopath-platform](https://github.com/zhouyi-xiaoxiao/biopath-platform) — BioPath: research prototype turning synthetic site maps into trap placement coordinates with a rerunnable Monte Carlo proof bundle.
-- [openclaw-foundry-socialos](https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos) — local-first SocialOS prototype for structured relationship memory, grounded reflections, and approval-gated drafts.
-- [fusion.zhouyixiaoxiao.com](https://fusion.zhouyixiaoxiao.com/) — the Fusion Equilibrium Challenge project site.
-- [ime.zhouyixiaoxiao.com](https://ime.zhouyixiaoxiao.com/) — the Pre-IME keyboard-channel research site and interactive converter (UKAIRS 2026 / Lean 4).
-- [ggml-org/llama.cpp PR #34382](https://github.com/ggml-org/llama.cpp/pull/34382) — merged upstream contribution (11 Dec 2026): Jinja empty and trailing-comma tuple literal support.
 
 ## Threads
 
