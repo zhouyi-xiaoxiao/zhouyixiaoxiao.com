@@ -5,22 +5,25 @@
 #   https://zhouyixiaoxiao.com/llms-full.txt
 #   https://zhouyixiaoxiao.com/profile.json
 
-User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: ChatGPT-User
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Claude-SearchBot
 Allow: /
 
-User-agent: Applebot-Extended
+User-agent: Googlebot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 User-agent: *

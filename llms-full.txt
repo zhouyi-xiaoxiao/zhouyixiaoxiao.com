@@ -311,6 +311,20 @@ Why it matters: A snapshot with a date on it, so the record stays honest: finish
 _Fig. 12 — Work still under way, each line a walker that has not arrived yet._
 
 
+## Open-source software & tools (Dec 2026)
+
+- [apple-silicon-memory-governor](https://github.com/zhouyi-xiaoxiao/apple-silicon-memory-governor) — memory governance for Apple Silicon workloads.
+- [apple-silicon-media-arbiter](https://github.com/zhouyi-xiaoxiao/apple-silicon-media-arbiter) — media-workload arbitration for Apple Silicon.
+- [feishu-standin](https://github.com/zhouyi-xiaoxiao/feishu-standin) — an away-mode stand-in agent for one-to-one Feishu chats.
+- [wechat-local-gateway](https://github.com/zhouyi-xiaoxiao/wechat-local-gateway) — loopback-only REST and MCP gateway for a logged-in WeChat desktop session (read-only defaults, confirmed writes).
+- [whatsapp-local-gateway](https://github.com/zhouyi-xiaoxiao/whatsapp-local-gateway) — local-only Node.js gateway archiving one linked WhatsApp device with loopback HTTP and MCP access.
+- [revision-notes-kit](https://github.com/zhouyi-xiaoxiao/revision-notes-kit) — Markdown and KaTeX maths revision materials.
+- [biopath-platform](https://github.com/zhouyi-xiaoxiao/biopath-platform) — BioPath: research prototype turning synthetic site maps into trap placement coordinates with a rerunnable Monte Carlo proof bundle.
+- [openclaw-foundry-socialos](https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos) — local-first SocialOS prototype for structured relationship memory, grounded reflections, and approval-gated drafts.
+- [fusion.zhouyixiaoxiao.com](https://fusion.zhouyixiaoxiao.com/) — the Fusion Equilibrium Challenge project site.
+- [ime.zhouyixiaoxiao.com](https://ime.zhouyixiaoxiao.com/) — the Pre-IME keyboard-channel research site and interactive converter (UKAIRS 2026 / Lean 4).
+- [ggml-org/llama.cpp PR #34382](https://github.com/ggml-org/llama.cpp/pull/34382) — merged upstream contribution (11 Dec 2026): Jinja empty and trailing-comma tuple literal support.
+
 ## Threads
 
 - **Maths → AI** (从数学到 AI) — The same habit — measure the hidden route — aimed first at random walkers, then at AI agents. Entries: Physics-informed neural networks for partial differential equations (https://zhouyixiaoxiao.com/roots/#r-education_life-hkust-pinns-report); Researcher (Internship) at LiveX AI (https://zhouyixiaoxiao.com/westward/#e-us_ai_internship_career-livex-ai-internship-2025); 46 theorems, checked by machine (https://zhouyixiaoxiao.com/research/#r-research_fpt-dpma-lean); UKAIRS 2026: first-author paper accepted as a poster (https://zhouyixiaoxiao.com/ai/skipping-the-ime/#e-ai_research-ukairs-acceptance).

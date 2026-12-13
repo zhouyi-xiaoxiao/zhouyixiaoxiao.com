@@ -41,6 +41,20 @@ So far. — as of 6 Dec 2026. English at https://zhouyixiaoxiao.com/, Chinese (�
 - *Programmable multimodality and saddle-node loss of reaction-time peaks under a fixed catalyst budget* — Xiaoxiao Zhouyi — Manuscript in preparation (2026-09). [Reproduction archive](https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes)
 - *Spectral diagnostics and local fixed-budget sensitivity of critical points in finite encounter-reaction models* — Xiaoxiao Zhouyi — Working paper (2026-07)
 
+## Open-source software & tools (Dec 2026)
+
+- [apple-silicon-memory-governor](https://github.com/zhouyi-xiaoxiao/apple-silicon-memory-governor) — memory governance for Apple Silicon workloads.
+- [apple-silicon-media-arbiter](https://github.com/zhouyi-xiaoxiao/apple-silicon-media-arbiter) — media-workload arbitration for Apple Silicon.
+- [feishu-standin](https://github.com/zhouyi-xiaoxiao/feishu-standin) — an away-mode stand-in agent for one-to-one Feishu chats.
+- [wechat-local-gateway](https://github.com/zhouyi-xiaoxiao/wechat-local-gateway) — loopback-only REST and MCP gateway for a logged-in WeChat desktop session (read-only defaults, confirmed writes).
+- [whatsapp-local-gateway](https://github.com/zhouyi-xiaoxiao/whatsapp-local-gateway) — local-only Node.js gateway archiving one linked WhatsApp device with loopback HTTP and MCP access.
+- [revision-notes-kit](https://github.com/zhouyi-xiaoxiao/revision-notes-kit) — Markdown and KaTeX maths revision materials.
+- [biopath-platform](https://github.com/zhouyi-xiaoxiao/biopath-platform) — BioPath: research prototype turning synthetic site maps into trap placement coordinates with a rerunnable Monte Carlo proof bundle.
+- [openclaw-foundry-socialos](https://github.com/zhouyi-xiaoxiao/openclaw-foundry-socialos) — local-first SocialOS prototype for structured relationship memory, grounded reflections, and approval-gated drafts.
+- [fusion.zhouyixiaoxiao.com](https://fusion.zhouyixiaoxiao.com/) — the Fusion Equilibrium Challenge project site.
+- [ime.zhouyixiaoxiao.com](https://ime.zhouyixiaoxiao.com/) — the Pre-IME keyboard-channel research site and interactive converter (UKAIRS 2026 / Lean 4).
+- [ggml-org/llama.cpp PR #34382](https://github.com/ggml-org/llama.cpp/pull/34382) — merged upstream contribution (11 Dec 2026): Jinja empty and trailing-comma tuple literal support.
+
 ## All chapters
 
 - [01 · First Passage — PhD research: when a random walker first arrives](https://zhouyixiaoxiao.com/research/): Why one target can show two arrival peaks, and what removes the second: my single-author paper, submitted to Physical Review E (a physics journal). Chinese: [首达——博士研究：随机游走者何时第一次到达](https://zhouyixiaoxiao.com/zh/research/)
